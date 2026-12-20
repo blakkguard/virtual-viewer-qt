@@ -1,3 +1,5 @@
+This app was created with Codex under the direction of Blakkguard.
+
 # Virtual Viewer Qt
 
 Virtual Viewer Qt is a native Qt 6 viewer for local QEMU virtual machine
